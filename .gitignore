@@ -1,0 +1,19 @@
+# 构建产物
+bin/
+obj/
+*.dll
+*.pdb
+*.user
+.vs/
+.idea/
+
+# 游戏本体与运行期文件（不进仓库）
+DragonCreator_071/
+BepInEx/
+Screenshots/
+Exports/
+
+# 本地实验
+build/
+tmp*/
+*.log
